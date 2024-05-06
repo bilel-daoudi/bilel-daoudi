@@ -6,7 +6,7 @@ Technical lead and full stack developer
 
 A dedicated Software Engineer and Full-stack Developer, backed by a Master’s degree in "Data Science and Web Technologies." In my current role, I serve as a Full-stack Developer & Technical Lead, driving ERP and WEB projects for the E-commerce, logistics, and E-learning industries. My expertise spans the entire development lifecycle, from crafting robust software and database architectures to meticulous code structuring and full-stack development. I take pride in reviewing developer’s code and seamlessly executing DevOps tasks, including deployment, release management, troubleshooting, and ensuring minimal production downtime. As a seasoned Technical Lead, I have honed my skills in agile Project Management. I excel in breaking down features and user stories into actionable technical tasks using Work Breakdown Structure (WBS). Task planning and prioritization are second nature to me, and I've successfully implemented agile Scrum at the technical management level, leading agile and cross-functional teams to project success. My proficiency extends to a diverse set of technologies, including Angular, React, JQuery, SPRING, Flutter, AWS and MS SQL Server. I am passionate about delivering high-quality solutions and ensuring optimal performance in every project.
 
-* 🖥️  See my portfolio at [MyPortfolio](http://bilos.netlify.com)
+* 🖥️  See my portfolio at [MyPortfolio](http://bilos.netlify.app)
 * ✉️  You can contact me at [daoudi-bilel@outlook.com](mailto:daoudi-bilel@outlook.com)
 * 🧠  I'm learning Kubernites, aws
 * 🤝  I'm open to collaborating on Interesting projects
