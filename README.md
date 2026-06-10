@@ -1,15 +1,20 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Bilel Daoudi (Bilos)
 ============================================================================================================================================
 
-Technical lead and full stack developer
----------------------------------------
+Senior Frontend Engineer & Technical Lead 
+-----------------------------------------
 
-A dedicated Software Engineer and Full-stack Developer, backed by a Master’s degree in "Data Science and Web Technologies." In my current role, I serve as a Full-stack Developer & Technical Lead, driving ERP and WEB projects for the E-commerce, logistics, and E-learning industries. My expertise spans the entire development lifecycle, from crafting robust software and database architectures to meticulous code structuring and full-stack development. I take pride in reviewing developer’s code and seamlessly executing DevOps tasks, including deployment, release management, troubleshooting, and ensuring minimal production downtime. As a seasoned Technical Lead, I have honed my skills in agile Project Management. I excel in breaking down features and user stories into actionable technical tasks using Work Breakdown Structure (WBS). Task planning and prioritization are second nature to me, and I've successfully implemented agile Scrum at the technical management level, leading agile and cross-functional teams to project success. My proficiency extends to a diverse set of technologies, including Angular, React, JQuery, SPRING, Flutter, AWS and MS SQL Server. I am passionate about delivering high-quality solutions and ensuring optimal performance in every project.
+Senior Frontend Engineer & Technical Lead with a Master's in Data Science and Web Technologies. I specialize in building high-performance Web3 and decentralized interfaces using React, Next.js, and TypeScript — from wallet authentication and NFT-based access control to smart contract integrations and blockchain-powered UX.
+I've led full-stack and frontend teams across fintech, e-commerce, logistics, and e-learning, owning the full development lifecycle: architecture, code review, CI/CD, DevOps, and agile delivery. I'm passionate about developer experience, clean code, and shipping products that actually work at scale.
+What I'm working with:
+⚡ Web3: ethers.js · viem · wagmi · Wallet Auth · NFT Access Control · Smart Contract Integration
+🖥️ Frontend: React · Next.js · TypeScript · GraphQL · Tailwind CSS · Design Systems
+🔧 Infra: Docker · Kubernetes · Firebase · GCP · CI/CD · PostgreSQL
 
-* 🖥️  See my portfolio at [MyPortfolio](http://bilos.netlify.app)
-* ✉️  You can contact me at [daoudi-bilel@outlook.com](mailto:daoudi-bilel@outlook.com)
-* 🧠  I'm learning Kubernites, aws
-* 🤝  I'm open to collaborating on Interesting projects
+🖥️ Portfolio: bilos.netlify.app
+✉️ daoudi-bilel@outlook.com
+🧠 Currently deepening: Kubernetes · AWS · Decentralized Storage (IPFS)
+🤝 Open to collaborating on Web3, dApps, and blockchain-powered projects
 
 
 ### Skills
